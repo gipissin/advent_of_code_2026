@@ -28,7 +28,7 @@ Cada arquivo corresponde à solução de um dia do desafio.
 1. Clone este repositório:
 
 ```bash
-git clone https://github.com/SEU_USUARIO/advento_2026.git
+git clone https://github.com/gi_pissin/advento_2026.git
 ```
 
 2. Entre na pasta do projeto:
